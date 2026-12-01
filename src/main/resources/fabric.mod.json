@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "defensemode",
+  "version": "1.2.0",
+  "name": "Defense Mode",
+  "description": "Kamera lock ke player/mob. Hanya untuk operator atau host dunia sendiri. Client-only.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.defensemode.DefenseClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "fabric-api": "*", "minecraft": "1.21.11", "java": ">=21" }
+}
